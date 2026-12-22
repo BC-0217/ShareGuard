@@ -1,5 +1,17 @@
 # ShareGuard
 
+## Read the guide in your language / 언어별 쉬운 안내서
+
+| Language | Plain-text guide |
+|---|---|
+| 한국어 | [한국어 안내서](docs/guide/ko/README.txt) |
+| English | [English guide](docs/guide/en/README.txt) |
+| 日本語 | [日本語ガイド](docs/guide/ja/README.txt) |
+| 简体中文 | [简体中文使用指南](docs/guide/zh-CN/README.txt) |
+| Русский | [Руководство на русском](docs/guide/ru/README.txt) |
+| Français | [Guide en français](docs/guide/fr/README.txt) |
+| हिन्दी | [हिन्दी मार्गदर्शिका](docs/guide/hi/README.txt) |
+
 공유하기 전에 파일·폴더·ZIP 안에 개인 키, 토큰, 비밀번호 같은 민감정보가 남아
 있는지 **내 PC에서** 점검하는 도구입니다. 일반 사용자를 위한 한국어 기본 GUI와
 개발자를 위한 CLI를 제공합니다. 버전 0.1.0. 공개 제품 지원 범위는 **Windows 10/11 x64**입니다(현재 검증 호스트: Windows 10 빌드 19045).
